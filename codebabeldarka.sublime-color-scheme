@@ -16,7 +16,7 @@
   "globals": {
     "background": "var(bg_principal)",
     "foreground": "var(fg_principal)",
-    "caret": "var(cor_cursor)",
+    "caret": "var(color_cursor)",
     "line_highlight": "#161827",
     "selection": "#2e3041",
     "gutter_foreground": "#4d5264"
