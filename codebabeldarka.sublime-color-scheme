@@ -1,0 +1,44 @@
+{
+  "name": "codebabeldarka",
+  "author": "codebabel",
+
+  // 1. PALETA DE CORES (Suas variáveis)
+  "variables": {
+    "bg_principal": "#01030a",
+    "fg_principal": "#b6bbd8",
+    "color_cursor": "#a8dbd6",
+    "color_keywords": "#c787f1",
+    "color_strings": "#7add7f",
+    "color_comentarios": "#3e4253"
+  },
+
+  // 2. CORES DA INTERFACE DO EDITOR (Globais)
+  "globals": {
+    "background": "var(bg_principal)",
+    "foreground": "var(fg_principal)",
+    "caret": "var(cor_cursor)",
+    "line_highlight": "#161827",
+    "selection": "#2e3041",
+    "gutter_foreground": "#4d5264"
+  },
+
+  // 3. CORES DO CÓDIGO (Regras de Sintaxe)
+  "rules": [
+    {
+      "name": "Comments",
+      "scope": "comment, punctuation.definition.comment",
+      "foreground": "var(color_comentarios)",
+      "font_style": "italic"
+    },
+    {
+      "name": "Keywords (if, else, return, const, let)",
+      "scope": "keyword, storage.type",
+      "foreground": "var(color_keywords)"
+    },
+    {
+      "name": "Strings",
+      "scope": "string",
+      "foreground": "var(color_strings)"
+    }
+  ]
+}
